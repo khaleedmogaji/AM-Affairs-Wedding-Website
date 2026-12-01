@@ -158,11 +158,11 @@ document.addEventListener('DOMContentLoaded', () => {
     location.insertAdjacentHTML('beforeend',`<div class="venue-custom"><p class="eyebrow">WHEN & WHERE</p><h2>GIMS Event Centre</h2><p class="venue-subtitle">Ogun State</p><div class="venue-info-grid"><article class="venue-info-card"><span class="venue-info-icon" aria-hidden="true">▣</span><span class="venue-info-label">DATE</span><strong>20/12/2026</strong></article><article class="venue-info-card"><span class="venue-info-icon" aria-hidden="true">◷</span><span class="venue-info-label">TIME</span><strong>9:30 AM PROMPT</strong></article><article class="venue-info-card"><span class="venue-info-icon" aria-hidden="true">⌖</span><span class="venue-info-label">VENUE</span><strong>GIMS Event Centre, Ogun State</strong></article></div><div class="venue-route-card"><p class="eyebrow">ROUTE</p><p>From (Lagos) Iyana Iba / Iyanapaja → Ayobo → Ayetoro, drop at Abestos. Cross the road, drive, ride/walk forward and you are there.</p></div><a class="venue-map-link" href="${maps}" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></div>`);
     const programmeItems=[
       "Opening",
-      "Recitation of the Qur’an with different riwayah",
+      "Recitation of the holy qur'ān with different riwayah : Hafidh Mustofah Olona حفظه اللّه and others...",
       "Welcome Address",
       "Introduction of the Groom and Bride",
       "Introduction of the Groom and Bride's family",
-      "Lecture - Sheikh Tajudeen Uthmān (Mudeer Ma'had Uthmān bn Affan) حفظه اللّه",
+      "Lecturer : Sheikh Sa'eed bn Muhammad bn Thaani (Abū Ridwān) حفظه اللّه",
       "Ewi - Alagbade Ọrọ (Oba Akewi) حفظه اللّه",
       "Advice to the Couple 1 - Sheikh Bidmasii Abdulwāsii' (Cheif Imām Baruwa Central Mosque, Lagos) حفظه اللّه",
       "Advice to the Couple 2 - Sheikh Jubril Adeyemi Aluko (Grand Cheif Imām Edu Land) حفظه اللّه",
